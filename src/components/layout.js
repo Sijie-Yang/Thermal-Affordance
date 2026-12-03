@@ -50,7 +50,7 @@ const Skip = styled.a`
   position: fixed; top: -100px; left: 12px; z-index: 1002; padding: 10px 16px; background: #fff;
   &:focus { top: 10px; }
 `
-const links = [['home', 'Overview'], ['map', 'Explore data'], ['concept', 'About VATA'], ['method', 'Method'], ['research', 'Research'], ['team', 'Team']]
+const links = [['home', 'Overview'], ['map', 'Explore data'], ['concept', 'About VATA'], ['method', 'Method'], ['heat-resilience', 'Heat resilience'], ['research', 'Research'], ['team', 'Team']]
 
 export default function Layout({ children }) {
   const [open, setOpen] = useState(false)
